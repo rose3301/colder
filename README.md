@@ -8,7 +8,7 @@ Intelligence (www.aaai.org). All rights reserved.
 
 ## Extended Version
 
-[Download the extended paper with technical appendices (PDF)](https://github.com/USERNAME/colder/releases/download/colder-aaai27/Extended.pdf)
+[Download the extended paper with technical appendices (PDF)](https://github.com/rose3301/colder/releases/download/colder-aaai27/Extended.pdf)
 
 ## Code
 
