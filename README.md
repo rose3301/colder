@@ -2,8 +2,9 @@
 
 **Lulu Zhu, Wei Bao, Juncheng Wang, and Ruoyu Wu**
 
-Accepted at the AAAI Conference on Artificial Intelligence
-(AAAI 2027), Main Technical Track.
+## Paper Copyright
+Copyright © 2027, Association for the Advancement of Artificial
+Intelligence (www.aaai.org). All rights reserved.
 
 ## Extended Version
 
